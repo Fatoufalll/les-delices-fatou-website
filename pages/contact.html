@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Les Délices de Fatou</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <img src="../images/logo.png" alt="Logo Les Délices de Fatou" class="logo">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="../pages/recettes.html">Recettes</a></li>
+                <li><a href="../pages/a-propos.html">À Propos</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contactez-nous</h2>
+        <p>Email : <a href="mailto:contact@lesdelicesdefatou.com">contact@lesdelicesdefatou.com</a></p>
+        <form method="post" action="traitement.php">
+            <p>
+            <label for="name">Nom : </label>
+            <input type="text" id="name" name="name" required placeholder="Entrez votre nom" />
+            </p>
+            <p>
+                <label for="mail">E-mail : </label>
+                <input type="email" id="mail" name="mail" />
+                </p>
+                <p>
+                    <label for="phone">Téléphone : </label>
+                    <input type="tel" id="phone" name="phone" />
+                    </p>
+                    <p>
+                        <label for="web">Site : </label>
+                        <input type="URL" id="web" name="web" />
+                        </p>
+                        <p>
+                            <label for="message">Votre message : <br></label>
+                            <textarea id="message" name="message" cols="25" rows="5">Saisissez ici votre message
+                            </textarea>
+                            </p>
+                            <p><input type="submit" name="envoi" id="envoi" value="Envoyer"/></p>
+            </form>
+
+        <iframe src="https://www.google.com/maps/embed?..." width="600" height="450"></iframe>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Les Délices de Fatou | <a href="mentions-legales.html">Mentions Légales</a></p>
+    </footer>
+</body>
+</html>
